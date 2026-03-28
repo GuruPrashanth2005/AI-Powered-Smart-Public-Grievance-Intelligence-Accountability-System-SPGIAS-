@@ -1,234 +1,237 @@
 # AI-Powered Smart Public Grievance Intelligence & Accountability System (SPGIAS)
 
-## Overview
+---
 
-The **AI-Powered Smart Public Grievance Intelligence & Accountability System (SPGIAS)** is an advanced **e-governance intelligence platform** designed to modernize traditional public complaint management systems.
+## 📌 Overview
 
-Existing grievance systems allow citizens to submit complaints but rely heavily on **manual categorization, static workflows, and limited transparency**. These limitations often lead to **delayed resolutions, poor accountability, and lack of predictive insights** for administrators.
+The **AI-Powered Smart Public Grievance Intelligence & Accountability System (SPGIAS)** is an advanced e-governance platform designed to modernize traditional public complaint management systems.
 
-SPGIAS introduces an **AI-driven governance layer** that automatically analyzes complaints, predicts delays, prioritizes urgent issues, and ensures transparency using **blockchain-based logging mechanisms**.
+Existing grievance platforms rely heavily on manual categorization, static workflows, and limited transparency. These limitations often lead to delayed resolutions, poor accountability, and lack of predictive insights.
 
-The system transforms grievance management from a **passive tracking system into a proactive governance intelligence platform**.
+SPGIAS introduces an **AI-driven governance layer** that automates complaint analysis, predicts delays, prioritizes urgent issues, and ensures transparency using secure logging mechanisms.
+
+> 🚀 The system aims to transform grievance management from a passive tracking system into a proactive governance intelligence platform.
 
 ---
 
-# Key Features
+## 🚨 Problem Statement
 
-### AI Complaint Classification
-
-Natural Language Processing (NLP) automatically categorizes citizen complaints into relevant departments such as:
-
-* Water Supply
-* Electricity
-* Road Infrastructure
-* Waste Management
-* Public Safety
-* Administrative Services
-
-This eliminates manual sorting and speeds up complaint routing.
+- Manual complaint categorization leads to delays
+- No intelligent prioritization of urgent issues
+- Lack of transparency in complaint handling
+- No predictive insights for administrators
+- Limited accountability of officers
 
 ---
 
-### Sentiment & Urgency Detection
+## 💡 Solution
 
-AI analyzes complaint text to determine emotional tone and urgency.
+SPGIAS integrates:
 
-Example:
-
-| Complaint                             | Sentiment | Priority  |
-| ------------------------------------- | --------- | --------- |
-| "Street light broken for 2 days"      | Neutral   | Medium    |
-| "Water supply unavailable for a week" | Negative  | High      |
-| "Hospital electricity failure"        | Critical  | Emergency |
+- **AI (NLP)** for complaint understanding
+- **Predictive analytics** for delay detection
+- **Automated workflows** for escalation
+- **Secure logging** for transparency
+- **Analytics dashboards** for governance insights
 
 ---
 
-### Resolution Risk Score (RRS)
+## 🔑 Key Features
 
-SPGIAS calculates a **Resolution Risk Score** using predictive machine learning models.
+### 🤖 AI Complaint Classification
 
-The system predicts:
+Automatically categorizes complaints into:
 
-* Probability of SLA violation
-* Resolution delay risk
-* Escalation necessity
-
-This allows administrators to **act before problems escalate**.
-
----
-
-### Intelligent Escalation System
-
-Instead of waiting for deadlines to pass, SPGIAS automatically escalates complaints when:
-
-* SLA deadlines approach
-* Officer inactivity is detected
-* Similar complaints are repeatedly reported
-* Risk score crosses a threshold
+- Water Supply
+- Electricity
+- Road Infrastructure
+- Waste Management
+- Public Safety
+- Administrative Services
 
 ---
 
-### Blockchain-Based Transparency
+### 📊 Sentiment & Urgency Detection
 
-All complaint status updates are **securely hashed and logged** using blockchain mechanisms.
+Analyzes complaint text to determine urgency:
 
-Benefits:
-
-* Tamper-proof complaint history
-* Transparent resolution tracking
-* Prevention of fake complaint closures
-* Improved citizen trust
-
----
-
-### Governance Intelligence Dashboard
-
-Administrators gain access to powerful analytics dashboards including:
-
-* Complaint heatmaps across regions
-* Department performance metrics
-* Officer accountability analytics
-* Delay prediction insights
-* Historical grievance trends
+| Complaint                           | Sentiment | Priority  |
+| ----------------------------------- | --------- | --------- |
+| Street light broken for 2 days      | Neutral   | Medium    |
+| Water supply unavailable for a week | Negative  | High      |
+| Hospital electricity failure        | Critical  | Emergency |
 
 ---
 
-# System Architecture
+### 📈 Resolution Risk Score (RRS)
+
+Predicts:
+
+- Delay probability
+- SLA violation risk
+- Need for escalation
+
+---
+
+### 🚨 Intelligent Escalation System
+
+Automatically escalates complaints when:
+
+- SLA deadlines approach
+- Officer inactivity is detected
+- Risk score exceeds threshold
+- Repeated complaints occur
+
+---
+
+### 🔐 Secure Logging (Integrity Layer)
+
+- Complaint updates are hashed
+- Prevents tampering
+- Ensures transparency
+
+---
+
+### 📊 Governance Intelligence Dashboard
+
+Provides:
+
+- Complaint heatmaps
+- Department performance
+- Officer analytics
+- Delay insights
+- Historical trends
+
+---
+
+## ✅ Implemented Features (Prototype)
+
+- Role-based authentication (Citizen / Officer / Admin)
+- Complaint submission and tracking
+- NLP-based complaint classification
+- Sentiment-based priority detection
+- SLA tracking and escalation logic
+- Admin dashboard with analytics
+- Hash-based logging for integrity
+
+---
+
+## 🔄 System Workflow
+
+1. Citizen submits complaint
+2. AI processes and classifies complaint
+3. Priority and risk score assigned
+4. Complaint routed to department
+5. SLA monitoring starts
+6. Escalation triggered if needed
+7. Updates securely logged
+8. Admin monitors via dashboard
+
+---
+
+## 🏗️ System Architecture
 
 ```
-Citizen Complaint Portal
-        │
-        ▼
-API Gateway
-        │
-        ▼
+Citizen Portal
+      ↓
+Backend API (Node.js)
+      ↓
 AI Processing Layer
- ├─ NLP Complaint Classification
- ├─ Sentiment Analysis
- ├─ Risk Prediction Model
-        │
-        ▼
+ (Classification + Sentiment + Risk)
+      ↓
 Workflow Engine
- ├─ Department Assignment
- ├─ Escalation Logic
- ├─ SLA Monitoring
-        │
-        ▼
-Blockchain Logging Layer
-        │
-        ▼
-Analytics Dashboard
- ├─ Heatmaps
- ├─ Performance Metrics
- ├─ Governance Insights
+ (Assignment + SLA + Escalation)
+      ↓
+Database (MongoDB)
+      ↓
+Secure Hash Logging
+      ↓
+Admin Dashboard
 ```
 
 ---
 
-# Tech Stack
+## 🧰 Tech Stack
 
-### Frontend
+### 🔹 Core Technologies
 
-* React.js
-* Tailwind CSS
-* Chart.js / D3.js (data visualization)
-
-### Backend
-
-* Node.js / FastAPI
-* REST APIs
-* Microservice architecture
-
-### AI & Machine Learning
-
-* Python
-* Scikit-learn
-* TensorFlow / PyTorch
-* NLP (spaCy / HuggingFace Transformers)
-
-### Database
-
-* PostgreSQL
-* MongoDB
-
-### Blockchain Layer
-
-* Ethereum / Hyperledger
-* Hash-based transaction logging
-
-### Cloud Infrastructure
-
-* AWS / Azure / Google Cloud
-* Docker containers
-* Kubernetes (optional scaling)
+- **Frontend:** React.js, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **AI/ML:** Python (Scikit-learn, NLP)
+- **Authentication:** JWT
+- **Security:** SHA-256 hashing
+- **Charts:** Chart.js
 
 ---
 
-# Use Cases
+### 🔹 Future / Scalable Technologies
 
-### Smart Cities
-
-City governments can monitor civic complaints and improve service delivery.
-
-### Government Departments
-
-Track departmental efficiency and reduce grievance backlogs.
-
-### Public Accountability Platforms
-
-Ensure transparent resolution tracking.
-
-### Policy Decision Support
-
-Analyze complaint data to identify systemic infrastructure issues.
+- Cloud: AWS / Azure / GCP
+- Containerization: Docker
+- Advanced AI: Deep Learning models
+- Blockchain: Ethereum / Hyperledger
 
 ---
 
-# Future Enhancements
+## 🌍 Use Cases
 
-* Multilingual complaint processing
-* Voice-based grievance submission
-* AI chatbot for citizen support
-* Real-time IoT integration for infrastructure complaints
-* Predictive governance analytics
-
----
-
-# Impact
-
-SPGIAS provides multiple benefits:
-
-* Faster grievance resolution
-* Increased transparency
-* Improved administrative accountability
-* Data-driven governance
-* Better citizen satisfaction
+- Smart city governance
+- Government complaint systems
+- Public accountability platforms
+- Policy decision support
 
 ---
 
-# Contribution
+## 🔮 Future Enhancements
 
-Contributions are welcome.
-Developers can contribute in the following areas:
+- Multilingual support
+- Voice-based complaint input
+- AI chatbot assistance
+- IoT integration
+- Advanced predictive analytics
 
-* AI model improvement
-* Dashboard analytics
-* Blockchain transparency layer
-* Scalable microservices architecture
+---
+
+## 📸 Screenshots
+
+_(To be added)_
+
+- User Dashboard
+- Complaint Submission Page
+- Admin Dashboard
+
+---
+
+## 🎯 Impact
+
+- Faster complaint resolution
+- Improved transparency
+- Better accountability
+- Data-driven governance
+- Increased citizen satisfaction
+
+---
+
+## 🤝 Contribution
+
+Contributions are welcome in:
+
+- AI model improvement
+- Dashboard enhancements
+- Security/logging systems
+- Scalable backend architecture
 
 ---
 
 # License
 
-This project is released under the **MIT License**.
+This project is licensed under the **MIT License**.
 
 ---
 
 # Author
 
 **GURU PRASHANTH S**
-
 AI & Automation Enthusiast
-AIML Student exploring real-world AI systems and intelligent automation platforms.
-
----
+AIML Student exploring real-world AI systems and intelligent automation.
