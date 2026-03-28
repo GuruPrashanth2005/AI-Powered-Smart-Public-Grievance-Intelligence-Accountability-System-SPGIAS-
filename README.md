@@ -223,7 +223,10 @@ Contributions are welcome in:
 - Scalable backend architecture
 
 ---
+## 🤝 Collaborators
 
+## PRASATH S • SURIYAPRAKASH S • NAVTHEEBAN M C • PAVITHRA R
+---
 # License
 
 This project is licensed under the **MIT License**.
